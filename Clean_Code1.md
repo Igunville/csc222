@@ -27,3 +27,19 @@
    other programmers have made the old system even better. Essentially it
    creates a race between the two.
 
+5. Code rot is caused by rigitity, which is when code resists change so you have
+   to change other things to change it. One example of this is when you change
+   one thing and it messes up another so you fix the next and it messes up the
+   next all because the code is not built to change. Another reason it happens
+   is fragility which is when the repair of something small causes issues in
+   other parts that have no relationship to the original fix. One other reason
+   is iseperability. This is when one part of a system cant be used in antoher
+   system. The final reason is opacity which is when reading the code doesnt
+   help you understand what a system does. It is hard to read, understand and
+   change.
+
+6. Uncle Bob tells us that even though we have to go fast, we need to take our
+   time and not make a mess because we will nto go back and change it later. If
+   you want to go fast you have to stay clean. Even if this takes longer, it is
+   better and actually faster in the short and long term.
+
