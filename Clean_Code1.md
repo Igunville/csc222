@@ -43,3 +43,13 @@
    you want to go fast you have to stay clean. Even if this takes longer, it is
    better and actually faster in the short and long term.
 
+7. Clean code is when code is elegant and effiecient. The creater of c++ says
+   clena code should do 1 thing. Another coder said clean code is simple and
+   direct and reads like well written prose. The author is working effectively
+   with legacy code says "clean code looks like it was written by someone who
+   cares". One final guy said you know you are reading clean code when
+   everything you read is pretty much what you expected.
+
+8. The founder of the boy scouts said leave the world better then you found it.
+   Uncle Bob says this is important because it will always make code better and
+   cleaner if you do this. 
