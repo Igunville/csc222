@@ -1,20 +1,11 @@
-1. Engineers produce documents that specify how to build products. The source
-   code is produced by software engineers. The source code is the document
-   that the true product uses. When we evolve a design, it is hard to make
-   sure that it will continue to work.
-2. In the video, he presents big design up front as badly in software
-   development because it is much cheaper then in any other field to build it
-   and then change it. This deos not make sense in other engineering fields
-   because it is much more expenseive to duild it then design it. He uses the
-   though experiement of a house to illustrate this.
-3. In episode 1, we looked at rigidity, fragility and insperability. Rigidity
-   is when it is hard to change something in the code without needing to
-   change anything else. Fragility is when you change one small change to one
-   module causes issues in other unrelated modules. Inseperability is when you
-   cant remove one module and implement it somewhere else. The design smells
-   from this video are
-4.
-5.
-6.
-7.
+1. Engineers produce documents that specify how to build products. The source code is produced by software engineers. The source code is the document that the true product uses. When we evolve a design, it is hard to make sure that it will continue to work.
+
+2. In the video, he presents big design up front as badly in software development because it is much cheaper then in any other field to build it and then change it. This deos not make sense in other engineering fields because it is much more expenseive to duild it then design it. He uses the though experiement of a house to illustrate this.
+
+3. In episode 1, we looked at rigidity, fragility and insperability. Rigidity is when it is hard to change something in the code without needing to change anything else. Fragility is when you change one small change to one module causes issues in other unrelated modules. Imobile is when you cant remove one module and implement it somewhere else. The first design smell is viscosity, this means that a simple change is costly to make. It happens when developers tolerate bad conditions and do not correct them. Needless complexity is when it is prepared for the future which makes it uneccesarily complex. You do not have to put loads of anticipatory design.
+4. Uncle Bob says that we should not put hooks for the future. YAGNI stands for You Arent Gonna Need It. Adding extra hooks makes more code that has to be maintained and tested. It just makes it uneccesarily complex.
+
+5. Your boss calls you into an office and asks you to write a program, you then give him the lowest estimate and you start to get busy, monday you have to train someone, tuesday you have a meeting, wednesday you have to fix a bug, thursday you have antoher meeting but compile it and it works, Friday everythign is going well but you have to look busy. A few months later your boss comes to you and wants you to write something else. You could add somehting but then everyone in your company that has used it woudl have to recompile it, so you chang it to something else. A few months later, your boss asks to see you again and you have to add another thing. You just have to add one more line. It is clear your boss is goign to keep asking you to change it. That module will get worse as you add more things. Object-Orieneted design could hace solved this.
+6. Object-design is when you use a standard in and standard out, this prevents the code rot. You make it so you can use the samething. This creates a more clean system that will already work with every other things that your boss wants you to add to it. 
+7. Object-Oriented programming is essentially the ability to invert key dependincies
 
